@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Create Account</h2>
+
+    <input
+        type="text"
+        id="username"
+        placeholder="Username">
+
+    <input
+        type="email"
+        id="email"
+        placeholder="Email">
+
+    <div class="password-container">
+
+        <input
+            type="password"
+            id="password"
+            placeholder="Password"
+            onkeyup="checkStrength()">
+
+        <span onclick="togglePassword('password')">
+            👁️
+        </span>
+
+    </div>
+
+    <div id="strength"></div>
+
+    <div class="password-container">
+
+        <input
+            type="password"
+            id="confirmPassword"
+            placeholder="Confirm Password">
+
+        <span onclick="togglePassword('confirmPassword')">
+            👁️
+        </span>
+
+    </div>
+
+    <input
+        type="file"
+        id="profileImage"
+        accept="image/*">
+
+    <img
+        id="preview"
+        class="profile-preview"
+        src=""
+        style="display:none;">
+
+    <button onclick="register()">
+        Register
+    </button>
+
+    <p>
+        Already have an account?
+        <a href="index.html">
+            Login
+        </a>
+    </p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

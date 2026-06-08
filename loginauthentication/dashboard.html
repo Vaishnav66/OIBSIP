@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-container dashboard">
+    <h2>Dashboard</h2>
+
+    <img
+        id="profilePic"
+        src=""
+        alt="Profile">
+
+    <h3 id="welcome"></h3>
+
+<p id="email"></p>
+
+<p id="lastLogin"></p>
+
+<p id="currentLogin"></p>
+
+<button
+    class="logout-btn"
+    onclick="logout()">
+
+    Logout
+
+</button>
+
+</div>
+
+<script>
+
+let user =
+JSON.parse(
+localStorage.getItem(
+"loggedInUser"
+));
+
+if(!user){
+
+    window.location.href =
+    "index.html";
+}
+
+document
+.getElementById("welcome")
+.innerText =
+"Welcome, " +
+user.username;
+
+document
+.getElementById("email")
+.innerText =
+user.email;
+
+document
+.getElementById("profilePic")
+.src =
+user.profileImage;
+
+document
+.getElementById("lastLogin")
+.innerText =
+"Previous Login : " +
+(user.lastLogin || "First Login");
+
+document
+.getElementById("currentLogin")
+.innerText =
+"Current Login : " +
+(user.currentLogin || "Now");
+
+</script>
+
+<script src="script.js"></script>
+
+</body>
+</html>

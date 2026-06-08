@@ -1,0 +1,192 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        135deg,
+        #022b4d,
+        #003d66,
+        #004d73
+    );
+
+    padding:40px;
+}
+
+.container{
+
+    width:90%;
+    margin:auto;
+}
+
+.header{
+
+    background:white;
+
+    text-align:center;
+
+    padding:15px;
+
+    font-size:28px;
+
+    margin-bottom:30px;
+
+    border-radius:5px;
+}
+
+.main{
+
+    display:flex;
+
+    gap:40px;
+
+    align-items:flex-start;
+}
+
+.form-box{
+
+    width:300px;
+
+    background:white;
+
+    padding:20px;
+
+    border-radius:5px;
+}
+
+.form-box input,
+.form-box textarea{
+
+    width:100%;
+
+    padding:10px;
+
+    margin-bottom:15px;
+
+    border:1px solid #ccc;
+
+    border-radius:3px;
+}
+
+.form-box textarea{
+
+    height:180px;
+
+    resize:none;
+}
+
+.form-box button{
+
+    width:100%;
+
+    padding:12px;
+
+    border:none;
+
+    background:#28a745;
+
+    color:white;
+
+    cursor:pointer;
+
+    border-radius:3px;
+}
+
+.form-box button:hover{
+
+    background:#218838;
+}
+
+.task-section{
+
+    flex:1;
+}
+
+.table-header{
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 2fr 100px;
+
+    color:white;
+
+    font-weight:bold;
+
+    padding:10px 0;
+
+    border-bottom:
+    2px solid white;
+
+    margin-bottom:15px;
+}
+
+.task-card{
+
+    background:white;
+
+    display:grid;
+
+    grid-template-columns:
+    1fr 2fr 100px;
+
+    padding:20px;
+
+    margin-bottom:15px;
+
+    border-radius:5px;
+
+    align-items:center;
+}
+
+.delete-btn{
+
+    background:#dc3545;
+
+    color:white;
+
+    border:none;
+
+    width:40px;
+
+    height:40px;
+
+    cursor:pointer;
+
+    border-radius:4px;
+
+    justify-self:center;
+}
+
+.delete-btn:hover{
+
+    background:#c82333;
+}
+
+@media(max-width:768px){
+
+    .main{
+
+        flex-direction:column;
+    }
+
+    .form-box{
+
+        width:100%;
+    }
+
+    .table-header,
+    .task-card{
+
+        grid-template-columns:
+        1fr;
+        gap:10px;
+    }
+}
